@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font: "Urbanist", sans-serif;
+}
+
+
+
+html {
+    font-family: var(--font);
+}
+
+body {
+  cursor: default;
+    background-color: black;
+}
