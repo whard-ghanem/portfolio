@@ -29,13 +29,13 @@ export const SKILLS_CATEGORY = [
     {
         title: "Frontend",
         icon: Code2,
-        description: "Crafting beautiful, responive user interface",
+        description: "Crafting beautiful, responive user interfaces",
         skills:[
-            {name:"React",level:95,color:"bg-blue-500"},
-            {name:"TypeScript",level:90,color:"bg-blue-600"},
+            {name:"JavaScript",level:95,color:"bg-blue-500"},
+            {name:"React",level:90,color:"bg-blue-600"},
             {name:"Next.js",level:88,color:"bg-green-700"},
-            {name:"Tailwind CSS",level:92,color:"bg-cyan-500"},
-            {name:"Framer Motion",level:85,color:"bg-pink-500"},
+            {name:"TypeScript",level:92,color:"bg-cyan-500"},
+            {name:"SEO",level:85,color:"bg-pink-500"},
         ]
 
     },
@@ -47,7 +47,7 @@ export const SKILLS_CATEGORY = [
             {name:"Node.js",level:90,color:"bg-green-500"},
             {name:"Express.js",level:88,color:"bg-gray-700"},
             {name:"Python",level:85,color:"bg-yellow-500"},
-            {name:"GraphQL",level:80,color:"bg-pink-600"},
+            {name:"PHP",level:80,color:"bg-pink-600"},
             {name:"REST APIs",level:92,color:"bg-orange-500"},
         ]
 
@@ -58,41 +58,41 @@ export const SKILLS_CATEGORY = [
         description: "Managing and optimizing data storage",
         skills:[
             {name:"MongoDB",level:95,color:"bg-green-500"},
-            {name:"mySQL",level:90,color:"bg-blue-600"},
+            {name:"MySQL",level:90,color:"bg-blue-600"},
             {name:"Firebase",level:88,color:"bg-red-800"},
-            {name:"Prisma",level:92,color:"bg-indigo-500"},
-            {name:"Redis",level:85,color:"bg-yellow-500"},
+            {name:"Oracle",level:92,color:"bg-indigo-500"},
+            {name:"SPARQL",level:85,color:"bg-yellow-500"},
         ]
 
     },
     {
-        title: "Backend Again",
+        title: "Styling, Design & Motion",
         icon: Server,
-        description: "Building robust server-side solutions",
+        description: "Bringing Web Pages to Life",
         skills:[
-            {name:"Node.js",level:90,color:"bg-green-500"},
-            {name:"Express.js",level:88,color:"bg-gray-700"},
-            {name:"Python",level:85,color:"bg-yellow-500"},
-            {name:"GraphQL",level:80,color:"bg-pink-600"},
-            {name:"REST APIs",level:92,color:"bg-orange-500"},
+            {name:"CSS",level:90,color:"bg-green-500"},
+            {name:"Tailwind CSS",level:88,color:"bg-gray-700"},
+            {name:"Framer Motion",level:85,color:"bg-yellow-500"},
+            {name:"Material UI",level:80,color:"bg-pink-600"},
+            {name:"ShadCN",level:92,color:"bg-orange-500"},
         ]
 
     },
 ]
 
 export const TECH_STACK = [
-    "JavaScript",
-    "HTML5",
-    "CSS3",
-    "SASS",
-    "Webpack",
     "Vite",
-    "Jest",
-    "Cypress",
-    "Figma",
-    "Adobe XD",
-    "Notion",
-    "Stack",
+    "Redux",
+    "Axios",
+    "Git",
+    "GitHub",
+    "JSON",
+    "ASP.NET",
+    "MariaDB",
+    "GSAP",
+    "Base UI",
+    "Bootstrap",
+    "SASS",
 ]
 
 export const STATS = [
