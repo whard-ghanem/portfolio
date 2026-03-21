@@ -42,7 +42,7 @@ const ProjectCard = ({project,index,isDarkMode}) => {
 
                 {/* Hover Overlay with CTA Buttons */}
                 <motion.div
-                className="absolute inset-0 bg-black/65 backdrop-blur-xs opacity-0 group-hover:opacity-100 group-active:opacity-100 duration-300 transition-all flex items-center justify-center space-x-4">
+                className="absolute hidden lg:flex inset-0 bg-black/65 backdrop-blur-xs opacity-0 group-hover:opacity-100 group-active:opacity-100 duration-300 transition-all items-center justify-center space-x-4">
 
                     <motion.a
                     href={project.liveUrl}
@@ -75,7 +75,7 @@ const ProjectCard = ({project,index,isDarkMode}) => {
                     {project.title}
                 </h3>
 
-                <p className={`text-sm leading-relaxed mb-4 ${isDarkMode?"text-gray-400":"text-gray-600"}`}>
+                <p className={`text-sm leading-relaxed mb-3 ${isDarkMode?"text-gray-400":"text-gray-600"}`}>
                     {project.description}
                 </p>
 
@@ -91,6 +91,32 @@ const ProjectCard = ({project,index,isDarkMode}) => {
                         </span>
                     ))}
                 </div>
+                <motion.div
+                className="lg:hidden flex mt-4 mb-1 duration-300 transition-all items-center justify-between">
+
+                    <motion.a
+                    href={project.liveUrl}
+                    initial={{y:5,opacity:0.9}}
+                    whileHover={{y:0,opacity:1,scale:1.05}}
+                    whileTap={{y:0,opacity:1,scale:1.05}}
+                    className="bg-blue-500 hover:bg-blue-600 shadow-md shadow-blue-950/20 text-white px-11 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-colors">
+                        <ExternalLink size={16}/>
+                        <span>Live Demo</span>
+                    </motion.a>
+
+                    <motion.a
+                    href={project.githubUrl}
+                    initial={{y:5,opacity:0.9}}
+                    whileHover={{y:0,opacity:1,scale:1.05}}
+                    whileTap={{y:0,opacity:1,scale:1.05}}
+                    className={`px-14 py-2 rounded-full flex items-center shadow-md space-x-2 text-sm font-medium transition-colors
+                    ${isDarkMode?"  text-gray-900 bg-white/95 shadow-white/10 hover:bg-white hover:text-gray"
+                                :" text-gray-50 bg-black/95 shadow-gray-950/20 hover:bg-black hover:text-white"}`}>
+                        <FiGithub size={16}/>
+                        <span>GitHub</span>
+                    </motion.a>
+
+                </motion.div>
             </div>
 
         </div>
