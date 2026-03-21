@@ -99,7 +99,7 @@ const ProjectCard = ({project,index,isDarkMode}) => {
                     initial={{y:5,opacity:0.9}}
                     whileHover={{y:0,opacity:1,scale:1.05}}
                     whileTap={{y:0,opacity:1,scale:1.05}}
-                    className="bg-blue-500 hover:bg-blue-600 shadow-md shadow-blue-950/20 text-white px-11 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-colors">
+                    className="w-[48%] bg-blue-500 hover:bg-blue-600 shadow-md shadow-blue-950/20 text-white py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-colors justify-center">
                         <ExternalLink size={16}/>
                         <span>Live Demo</span>
                     </motion.a>
@@ -109,7 +109,7 @@ const ProjectCard = ({project,index,isDarkMode}) => {
                     initial={{y:5,opacity:0.9}}
                     whileHover={{y:0,opacity:1,scale:1.05}}
                     whileTap={{y:0,opacity:1,scale:1.05}}
-                    className={`px-14 py-2 rounded-full flex items-center shadow-md space-x-2 text-sm font-medium transition-colors
+                    className={`w-[48%] py-2 rounded-full flex items-center shadow-md space-x-2 text-sm font-medium transition-colors justify-center
                     ${isDarkMode?"  text-gray-900 bg-white/95 shadow-white/10 hover:bg-white hover:text-gray"
                                 :" text-gray-50 bg-black/95 shadow-gray-950/20 hover:bg-black hover:text-white"}`}>
                         <FiGithub size={16}/>
