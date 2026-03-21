@@ -153,7 +153,7 @@ const SkillsSections = () => {
                         <motion.span
                         key={Index}
                         whileHover={{y:-2,scale:1.05}}
-                        className={`px-4 py-2 text-sm rounded-full border transition-all duration-300
+                        className={`px-4 py-2 text-sm rounded-full border transition-colors duration-300
                         ${isDarkMode?"bg-gray-900 border-gray-700 text-gray-300 hover:border-gray-600"
                                     :"bg-white border-gray-300 text-gray-700 hover:border-gray-400"}`}>
                             {tech}

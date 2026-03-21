@@ -29,7 +29,7 @@ export const SKILLS_CATEGORY = [
     {
         title: "Frontend",
         icon: Code2,
-        description: "Crafting beautiful, responive user interfaces",
+        description: "Crafting beautiful, responsive user interfaces",
         skills:[
             {name:"JavaScript",level:95,color:"bg-blue-500"},
             {name:"React",level:90,color:"bg-blue-600"},
@@ -93,6 +93,7 @@ export const TECH_STACK = [
     "Base UI",
     "Bootstrap",
     "SASS",
+    "Email JS"
 ]
 
 export const STATS = [
@@ -105,7 +106,7 @@ export const PROJECTS=[
     {
         id:1,
         title:"Developer Portfolio",
-        description: "Personal portfolio website showcasing my skills, work experience, and latest projects. Developed with React, Tailwind, and Framer Motion.",
+        description: "Personal portfolio website showcasing my skills, work experience, and latest projects. Developed with React, Tailwind, Framer Motion, and Email JS.",
         image:PROJECT_IMG_1,
         tags:["React","Vite","Tailwind CSS","Framer Motion","Lucide React","EmailJS"],
         liveUrl:"https://whard-ghanem.netlify.app/",
@@ -190,7 +191,7 @@ export const JOURNEY_STEPS=[
         color:"bg-rose-500",
     },
     {
-        year: "2025",
+        year: "2016",
         title:"Front-End Developer",
         company:"Future Vision Software Development",
         description: "Continued growing as a developer, collaborating across teams to build scalable, modern web apps and deliver high-quality, maintainable interfaces.",

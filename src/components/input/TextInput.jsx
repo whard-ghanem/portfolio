@@ -1,12 +1,13 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 
-const TextInput = ({isDarkMode,value,handleInputChange,textarea,label}) => {
+const TextInput = ({isDarkMode,name,value,handleInputChange,textarea,label}) => {
     const [isFocused, setIsFocused] = useState(false);
     const InputComponent =  textarea?"textarea":"input";
   return (
     <div className="relative">
         <InputComponent
+        name={name}
         rows={10}
         maxLength={2000}
         id={label}

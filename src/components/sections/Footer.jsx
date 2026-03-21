@@ -29,7 +29,7 @@ const Footer = () => {
                 transition={{ duration: 1.5, ease: "easeInOut" }} />
 
             <motion.div
-                className={`absolute top-0 h-0.5 w-32 bg-linear-to-r
+                className={`absolute top-0 h-0.5 w-32 bg-linear-to-r hidden md:block
             ${isDarkMode ? "from-transparent via-purple-500 to-transparent"
                         : "from-transparent via-purple-600 to-transparent"}`}
                 animate={{ x: ["-50%", "calc(100vw + 50%)"] }}

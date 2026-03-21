@@ -1,3 +1,4 @@
+import emailjs from 'emailjs-com';
 import { useState, useRef } from "react";
 import { motion, useInView, useScroll, useTransform } from "framer-motion";
 import { Send } from "lucide-react";
@@ -25,17 +26,32 @@ const ContactSection = () => {
         })
     };
 
-    const handleSubmit = async (e) => {
+
+    const handleSubmit = (e) => {
         e.preventDefault();
         setIsSubmitting(true);
 
-        //Simulate API Call
-        await new Promise((resolve) => setTimeout(resolve, 1000));
-
-        setIsSubmitting(false);
-        setShowSuccess(true);
-        setFormData({ name: "", email: "", message: "" });
+        emailjs.send(
+            'service_jkfw5vc',
+            'template_eohvw9d',
+            {
+                name: formData.name,
+                email: formData.email,
+                message: formData.message,
+            },
+            'vw53aWMTZ5Fl2KTfI'
+          ).then((result) => {
+            setShowSuccess(true);
+            setIsSubmitting(false);
+            setFormData({ name: "", email: "", message: "" });
+        }, (error) => {
+            alert("Error sending email");
+            setIsSubmitting(false);
+        });
+        
     }
+        
+        
 
     return (
         <section
@@ -98,34 +114,38 @@ const ContactSection = () => {
 
                             <h3 className="text-2xl font-medium mb-8">Send me a Message</h3>
 
-                            <div className="space-y-6">
+                            <form onSubmit={handleSubmit} className="space-y-6">
                                 <div className="grid md:grid-cols-2 gap-6">
                                     <TextInput
                                         isDarkMode={isDarkMode}
                                         value={formData.name}
+                                        name="name"
                                         handleInputChange={(text) => handleInputChange("name", text)}
                                         label="Your Name" />
 
                                     <TextInput
                                         isDarkMode={isDarkMode}
                                         value={formData.email}
+                                        name="email"
                                         handleInputChange={(text) => handleInputChange("email", text)}
                                         label="Email Address" />
                                 </div>
                                 <TextInput
                                     isDarkMode={isDarkMode}
                                     value={formData.message}
+                                    name="message"
                                     handleInputChange={(text) => handleInputChange("message", text)}
                                     textarea={true} 
                                     label="Your Message" />
 
 
                                 <motion.button
+                                type="submit"
                                     disabled={IsSubmitting}
                                     whileHover={{ y: -2, scale: 1.02 }}
                                     whileTap={{ scale: 0.98 }}
                                     className="w-full bg-blue-500 hover:bg-blue-600 disabled:bg-blue-400 text-white py-4 rounded-xl text-sm uppercase tracking-wider font-medium flex items-center justify-center space-x-2 cursor-pointer"
-                                    onClick={handleSubmit}>
+                                >
 
                                     {IsSubmitting ? (
                                         <>
@@ -146,7 +166,7 @@ const ContactSection = () => {
 
                                     )}
                                 </motion.button>
-                            </div>
+                            </form>
 
 
                         </motion.div>

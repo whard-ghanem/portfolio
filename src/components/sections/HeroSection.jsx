@@ -80,12 +80,14 @@ const HeroSection = () => {
                                         <img src={PROFILE_PIC_SQUARE} alt="Profile Picture" className='w-full h-full object-cover' />
                                     </motion.div>
 
+
+                                    {/* Removed Animated Border On Mobile Screens for Smoother Experience*/}
                                     {/*Outer Border*/}
-                                    <motion.div
+                                    {/* <motion.div
                                         animate={{ rotate: 360 }}
                                         transition={{ duration: 20, repeat: Infinity, ease: "linear", }}
                                         className='absolute -inset-2 rounded-2xl border border-blue-500/20'
-                                    />
+                                    /> */}
                                 </div>
                             </motion.div>
 

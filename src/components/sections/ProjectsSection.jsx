@@ -1,6 +1,5 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { ArrowUpRight, Code2, Globe, Zap, Users } from "lucide-react";
 
 
 import { useTheme } from "../../context/ThemeContext";

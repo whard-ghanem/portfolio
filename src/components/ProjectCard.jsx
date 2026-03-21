@@ -6,26 +6,26 @@ const ProjectCard = ({project,index,isDarkMode}) => {
 
   const cardVariants={
     hidden:{y:20,opacity:0},
-    visible:{y:0,opacity:1,transition:{duration:0.6,ease:"easeOut"}},
+    visible:{y:0,opacity:1,transition:{duration:0.2,ease:"linear"}},
   };
 
   return (
     <motion.div
     variants={cardVariants}
-    whileHover={{y:-8,transition:{duration:0.3,ease:"easeOut"}}}
+    whileHover={{y:-8,transition:{duration:0.2,ease:"easeOut"}}}
     className="group relative">
-        <div className={`rounded-2xl overflow-hidden border transition-all duration-500 backdrop-blur-sm hover:shadow-2xl hover:shadow-blue-500/10
+        <div className={`rounded-2xl overflow-hidden border backdrop-blur-sm hover:shadow-2xl hover:shadow-blue-500/10
         ${isDarkMode?"bg-gray-900/50 border-gray-800 hover:border-gray-700"
         :"bg-white/80 border-gray-200  hover:border-gray-300"}`}>
 
             {/* Project Image*/}
             <div className="relative overflow-hidden">
                 <img src={project.image} alt={project.title} 
-                className="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105"/>
+                className="w-full h-48 object-cover transition-all duration-500 group-hover:scale-105"/>
 
                 {/* Featured Badge*/}
                 {project.responsive && (
-                    <div className="absolute top-4 left-4">
+                    <div className="absolute top-4 left-4 z-50">
                         <span className="bg-blue-500 text-white text-xs px-3 py-1 rounded-full font-medium">
                             Responsive
                         </span>
@@ -33,7 +33,7 @@ const ProjectCard = ({project,index,isDarkMode}) => {
                 )}
 
                 {/* Category Badge */}
-                <div className="absolute top-4 right-4">
+                <div className="absolute top-4 right-4 z-50">
                     <span className={`text-xs px-3 py-1 rounded-full font-medium backdrop-blur-sm
                     ${isDarkMode?"bg-gray-800/80 text-gray-300":"bg-white/80 text-gray-700"}`}>
                         {project.category}
@@ -42,27 +42,24 @@ const ProjectCard = ({project,index,isDarkMode}) => {
 
                 {/* Hover Overlay with CTA Buttons */}
                 <motion.div
-                initial={{opacity:0}}
-                whileHover={{opacity:1}}
-                transition={{duration:0.3}}
-                className="absolute inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center space-x-4">
+                className="absolute inset-0 bg-black/65 backdrop-blur-xs opacity-0 group-hover:opacity-100 group-active:opacity-100 duration-300 transition-all flex items-center justify-center space-x-4">
 
                     <motion.a
                     href={project.liveUrl}
-                    initial={{y:5,opacity:0.5}}
+                    initial={{y:5,opacity:0.9}}
                     whileHover={{y:0,opacity:1,scale:1.05}}
-                    transition={{duration:0.3, delay:0.1}}
-                    className="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-colors">
+                    whileTap={{y:0,opacity:1,scale:1.05}}
+                    className="bg-blue-500 hover:bg-blue-600 border-blue-500 hover:border-blue-600 shadow-md shadow-blue-950/20 border-2 text-white px-4 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-colors">
                         <ExternalLink size={16}/>
                         <span>Live Demo</span>
                     </motion.a>
 
                     <motion.a
                     href={project.githubUrl}
-                    initial={{y:5,opacity:0.5}}
+                    initial={{y:5,opacity:0.9}}
                     whileHover={{y:0,opacity:1,scale:1.05}}
-                    transition={{duration:0.3, delay:0.2}}
-                    className="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-4 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-all">
+                    whileTap={{y:0,opacity:1,scale:1.05}}
+                    className="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-4 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-colors">
                         <FiGithub size={16}/>
                         <span>GitHub</span>
                     </motion.a>
