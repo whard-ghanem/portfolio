@@ -23,6 +23,9 @@ import PROJECT_IMG_1 from "../assets/images/portfolio-project.jpeg";
 import PROJECT_IMG_2 from "../assets/images/weather-app-project.jpeg";
 import PROJECT_IMG_3 from "../assets/images/shopping-cart-project.png";
 import PROJECT_IMG_4 from "../assets/images/todo-app-project.jpeg";
+import PROJECT_IMG_5 from "../assets/images/bootstrap-project.jpeg";
+import PROJECT_IMG_6 from "../assets/images/first-project.png";
+
 import { LayoutGroup } from "framer-motion";
 
 export const SKILLS_CATEGORY = [
@@ -147,6 +150,28 @@ export const PROJECTS=[
         responsive:true,
         category:"Front-End",
     },
+    {
+        id:5,
+        title:"Bootstrap Landing Page",
+        description: "A responsive static Bootstrap CSS landing page with sign up and sign in pages.",
+        image:PROJECT_IMG_5,
+        tags:["HTML","Bootstrap","CSS","Responsive","Static"],
+        liveUrl:"https://whard-ghanem-bootstrap-project.netlify.app/home",
+        githubUrl:"https://github.com/whard-ghanem/bootstrap-project",
+        responsive:true,
+        category:"Front-End",
+    },
+    {
+        id:6,
+        title:"My First Project",
+        description: "The first ever project in my coding journey. A static HTML & CSS Landing page that uses the extremely old HTML table technique to format the entire page. the code is very messy, but it holds a special place in my heart.",
+        image:PROJECT_IMG_6,
+        tags:["HTML","CSS","Tables"],
+        liveUrl:"https://whard-ghanem-first-project.netlify.app/",
+        githubUrl:"https://github.com/whard-ghanem/landing-page",
+        responsive:false,
+        category:"Front-End",
+    },
 ];
 
 export const JOURNEY_STEPS=[
@@ -191,7 +216,7 @@ export const JOURNEY_STEPS=[
         color:"bg-rose-500",
     },
     {
-        year: "2016",
+        year: "2026",
         title:"Front-End Developer",
         company:"Future Vision Software Development",
         description: "Continued growing as a developer, collaborating across teams to build scalable, modern web apps and deliver high-quality, maintainable interfaces.",
