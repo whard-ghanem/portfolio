@@ -19,12 +19,14 @@ Terminal,
 import {FiGithub, FiLinkedin,} from "react-icons/fi";
 import {FaReact, FaTelegramPlane, FaWhatsapp} from "react-icons/fa";
 
-import PROJECT_IMG_1 from "../assets/images/portfolio-project.jpeg";
-import PROJECT_IMG_2 from "../assets/images/weather-app-project.jpeg";
-import PROJECT_IMG_3 from "../assets/images/shopping-cart-project.png";
-import PROJECT_IMG_4 from "../assets/images/todo-app-project.jpeg";
-import PROJECT_IMG_5 from "../assets/images/bootstrap-project.jpeg";
-import PROJECT_IMG_6 from "../assets/images/first-project.png";
+import PROJECT_IMG_1 from "../assets/images/quiz-app-project.png";
+import PROJECT_IMG_2 from "../assets/images/social-app-project.png";
+import PROJECT_IMG_3 from "../assets/images/portfolio-project.jpeg";
+import PROJECT_IMG_4 from "../assets/images/weather-app-project.jpeg";
+import PROJECT_IMG_5 from "../assets/images/shopping-cart-project.png";
+import PROJECT_IMG_6 from "../assets/images/todo-app-project.jpeg";
+import PROJECT_IMG_7 from "../assets/images/bootstrap-project.jpeg";
+import PROJECT_IMG_8 from "../assets/images/first-project.png";
 
 import { LayoutGroup } from "framer-motion";
 
@@ -108,9 +110,31 @@ export const STATS = [
 export const PROJECTS=[
     {
         id:1,
+        title:"Redux Quiz App",
+        description: "React quiz app powered by Redux Toolkit with a modern responsive design styled using Tailwind CSS.",
+        image:PROJECT_IMG_1,
+        tags:["React","Vite","Redux Toolkit","Tailwind CSS","Lucide React","State Management"],
+        liveUrl:"https://whard-quiz.netlify.app/",
+        githubUrl:"https://github.com/whard-ghanem/react-redux-quiz-app",
+        responsive:true,
+        category:"Front-End",
+    },
+    {
+        id:2,
+        title:"Social App Interface",
+        description: "Responsive interactive UI of a social media platform designed with React + Vite and Material UI components, design system, and icons.",
+        image:PROJECT_IMG_2,
+        tags:["React","Vite","Material UI","Styled Components","Material Icons","MUI Themes"],
+        liveUrl:"https://whard-social.netlify.app/",
+        githubUrl:"https://github.com/whard-ghanem/react-mui-social",
+        responsive:true,
+        category:"Front-End",
+    },
+    {
+        id:3,
         title:"Developer Portfolio",
         description: "Personal portfolio website showcasing my skills, work experience, and latest projects. Developed with React, Tailwind, Framer Motion, and Email JS.",
-        image:PROJECT_IMG_1,
+        image:PROJECT_IMG_3,
         tags:["React","Vite","Tailwind CSS","Framer Motion","Lucide React","EmailJS"],
         liveUrl:"https://whard-ghanem.netlify.app/",
         githubUrl:"https://github.com/whard-ghanem/portfolio",
@@ -118,10 +142,10 @@ export const PROJECTS=[
         category:"Front-End",
     },
     {
-        id:2,
+        id:4,
         title:"Weather App",
         description: "Live weather application that uses the Open Weather API, and features Dynamic Background with Unsplash API, Local Storage, Current Location API, and Live Search.",
-        image:PROJECT_IMG_2,
+        image:PROJECT_IMG_4,
         tags:["React","Vite","CSS","REST API","Axios","Local Storage","Live Search"],
         liveUrl:"https://whard-ghanem-react-weather-app.netlify.app/",
         githubUrl:"https://github.com/whard-ghanem/weather-app",
@@ -129,10 +153,10 @@ export const PROJECTS=[
         category:"Front-End",
     },
     {
-        id:3,
+        id:5,
         title:"Shopping Cart",
         description: "Shopping cart application with CRUD features, where you can add, remove, and update items in the cart.",
-        image:PROJECT_IMG_3,
+        image:PROJECT_IMG_5,
         tags:["HTML","CSS","JavaScript","JSON","CRUD","Media Queries","Pseudo-Database"],
         liveUrl:"https://whard-ghanem.github.io/shopping-cart/",
         githubUrl:"https://github.com/whard-ghanem/shopping-cart",
@@ -140,10 +164,10 @@ export const PROJECTS=[
         category:"Front-End",
     },
     {
-        id:4,
+        id:6,
         title:"Todo App",
         description: "Todo List CRUD application developed With React + Vite, using functional components, hooks, and plain CSS for styling.",
-        image:PROJECT_IMG_4,
+        image:PROJECT_IMG_6,
         tags:["React","Vite","CSS","CRUD","State Management","Local Storage"],
         liveUrl:"https://whard-ghanem-react-vite-todo-app.netlify.app/",
         githubUrl:"https://github.com/whard-ghanem/react-vite-todo-app",
@@ -151,10 +175,10 @@ export const PROJECTS=[
         category:"Front-End",
     },
     {
-        id:5,
+        id:7,
         title:"Bootstrap Landing Page",
-        description: "A responsive static Bootstrap CSS landing page with sign up and sign in pages.",
-        image:PROJECT_IMG_5,
+        description: "Static landing page with sign up and sign in pages. Styled using Bootstrap CSS with a responsive design that works on various screens and devices.",
+        image:PROJECT_IMG_7,
         tags:["HTML","Bootstrap","CSS","Responsive","Static"],
         liveUrl:"https://whard-ghanem-bootstrap-project.netlify.app/home",
         githubUrl:"https://github.com/whard-ghanem/bootstrap-project",
@@ -162,11 +186,11 @@ export const PROJECTS=[
         category:"Front-End",
     },
     {
-        id:6,
+        id:8,
         title:"My First Project",
-        description: "The first ever project in my coding journey. A static HTML & CSS Landing page that uses the extremely old HTML table technique to format the entire page. the code is very messy, but it holds a special place in my heart.",
-        image:PROJECT_IMG_6,
-        tags:["HTML","CSS","Tables"],
+        description: "The first ever project in my coding journey. A static landing page using old HTML table trick to format the entire page. the code is very messy, but it holds a special place in my heart.",
+        image:PROJECT_IMG_8,
+        tags:["HTML","CSS","Tables","static"],
         liveUrl:"https://whard-ghanem-first-project.netlify.app/",
         githubUrl:"https://github.com/whard-ghanem/landing-page",
         responsive:false,
@@ -208,9 +232,9 @@ export const JOURNEY_STEPS=[
         color:"bg-emerald-600",
     },
     {
-        year: "2024",
+        year: "2025",
         title:"Junior Front-End Developer",
-        company:"XCORE for Technical Solutions",
+        company:"Future Vision Software Development",
         description: "Focused on crafting smooth responsive interfaces, optimizing performances, and improving user experience through clean, efficient code.",
         icon:Terminal,
         color:"bg-rose-500",
@@ -218,7 +242,7 @@ export const JOURNEY_STEPS=[
     {
         year: "2026",
         title:"Front-End Developer",
-        company:"Future Vision Software Development",
+        company:"Studio Forty Digital Marketing & Visualization",
         description: "Continued growing as a developer, collaborating across teams to build scalable, modern web apps and deliver high-quality, maintainable interfaces.",
         icon:FaReact,
         color:"bg-teal-700",
